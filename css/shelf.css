@@ -108,13 +108,14 @@ body{
 }
 
 /* 世界ごとの色設定 */
-.world-draconis .cover { background: #5c2525; }
-.world-kurokura .cover { background: #2c2c2c; }
-.world-ryukoto .cover  { background: #664b6e; }
-.world-anday .cover    { background: #855081; }
-.world-mm .cover  { background: #444772; }
-.world-siryou .cover  { background: #6d6430; }
-.world-dimension .cover  { background: #4b3016;}
+.world-ikukyo .cover { background: #3a3e53; }
+.world-jinyou .cover { background: #58243c; }
+.world-shirokuro .cover { background: #464646; }
+.world-kyomukyo .cover { background: #301f5e; }
+.world-shinra .cover { background: #5e3f70; }
+.world-vertual .cover { background: #285b64; }
+.world-sca .cover { background: #501d21; }
+.world-kontate .cover { background: #413277; }
 
 /* 空表示 */
 .empty{color:var(--muted);text-align:center;margin:24px 0}
@@ -123,8 +124,3 @@ body{
 @media (max-width: 520px){
   :root { --book-w: 96px; --book-h: 240px; }
 }
-
-
-
-
-
