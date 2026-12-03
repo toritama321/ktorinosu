@@ -1,0 +1,137 @@
+[
+  {
+    "id": "J1",
+    "title": "畏怖との邂逅",
+    "date": "2020-04-19",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J1.html",
+    "size":"std"
+  },
+  {
+    "id": "J2",
+    "title": "泥中の藍色",
+    "date": "2020-05-24",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J2.html",
+    "size":"std"
+  },
+  {
+    "id": "J3",
+    "title": "本物の、",
+    "date": "2020-06-21",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J3.html",
+    "size":"short"
+  },
+  {
+    "id": "J4",
+    "title": "まだ目は合わせない",
+    "date": "2020-06-28",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J4.html",
+    "size":"tall"
+  },
+  {
+    "id": "J5",
+    "title": "夢を見ていたい",
+    "date": "2020-07-12",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J5.html",
+    "size":"std"
+  },
+  {
+    "id": "J6",
+    "title": "真実はいらない",
+    "date": "2020-09-06",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J6.html",
+    "size":"std"
+  },
+  {
+    "id": "J7",
+    "title": "揺らめく炎",
+    "date": "2021-06-26",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J7.html",
+    "size":"short"
+  },
+  {
+    "id": "J8",
+    "title": "掴んだのは儚い光",
+    "date": "2021-09-04",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J8.html",
+    "size":"tall"
+  },
+  {
+    "id": "J9",
+    "title": "色褪せない藍色",
+    "date": "2021-11-13",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J9.html",
+    "size":"std"
+  },
+  {
+    "id": "J10",
+    "title": "刻み込まれた罪",
+    "date": "2022-01-02",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J10.html",
+    "size":"std"
+  },
+  {
+    "id": "J11",
+    "title": "相対するは神か妖か",
+    "date": "2022-04-05",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J11.html",
+    "size":"tall"
+  },
+  {
+    "id": "J12",
+    "title": "蠱惑の赤色",
+    "date": "2022-04-29",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J12.html",
+    "size":"short"
+  },
+  {
+    "id": "J13",
+    "title": "空色に轟く希",
+    "date": "2022-05-17",
+    "tags": ["神妖の巫女"],
+    "world": "jinyou",
+    "path": "stories/J13.html",
+    "size":"std"
+  },
+  {
+    "id": "Kon1",
+    "title": "任務前",
+    "date": "2024-10-03",
+    "tags": ["混沌と記憶の盾"],
+    "world": "kontate",
+    "path": "stories/Kon1.html",
+    "size":"short"
+  },
+  {
+    "id": "Kon2",
+    "title": "拝啓、仮面をつけた自分へ",
+    "date": "2025-03-09",
+    "tags": ["混沌と記憶の盾"],
+    "world": "kontate",
+    "path": "stories/Kon2.html",
+    "size":"tall"
+  }
+]

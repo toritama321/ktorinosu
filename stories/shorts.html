@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja" data-base="/torinosu/">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BOOK</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/shelf.css">
+  <script src="../js/main.js" defer></script>
+  <script src="../js/shelf.js" defer></script>
+</head>
+<body>
+  <div id="header-slot" class="u-invis header-reserve" data-include="header.html"></div>
+
+  <div class="pagebar" role="region" aria-label="ページ見出し">
+    <div class="pagebar__inner">
+      <span class="pagebar__title">BOOKS</span>
+      <span class="pagebar__sep" aria-hidden="true"></span>
+      <span class="pagebar__subtitle">短いお話</span>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <!-- タグのタブ -->
+    <div id="tagTabs" class="tabs" role="tablist" aria-label="タグで絞り込み"></div>
+
+    <!-- 本棚 -->
+    <section id="shelf" class="shelf" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>まだないかも。</p>
+  </main>
+
+  <div class="space-vertical"></div>
+  <button id="scrollTopBtn">▲</button>
+  <div id="footer-slot" class="u-invis footer-reserve" data-include="footer.html"></div>
+</body>
+</html>
+
